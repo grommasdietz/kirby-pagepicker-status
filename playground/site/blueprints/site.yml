@@ -1,0 +1,14 @@
+title: Playground
+
+options:
+  changeStatus: true
+
+fields:
+  pages:
+    type: pagelist
+  listed:
+    type: pagepicker
+    label: Listed pages on every level
+    query: site
+    subpages: true
+    status: listed

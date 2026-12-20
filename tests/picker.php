@@ -7,10 +7,10 @@ use Kirby\Filesystem\Dir;
 use Kirby\Form\Field;
 use Kirby\Form\Form;
 
-// Runs the field with the plugins of the site, so plugins
-// that replace the same field take part.
-$base = dirname(__DIR__, 4);
-require $base . '/vendor/autoload.php';
+// Runs the field with the plugins it is installed with for development,
+// so plugins that replace the same field take part.
+require dirname(__DIR__) . '/vendor/autoload.php';
+$plugins = require __DIR__ . '/Support/plugins.php';
 $root = sys_get_temp_dir() . '/picker-' . bin2hex(random_bytes(6));
 
 $check = static function (bool $condition, string $message): void {
@@ -29,9 +29,9 @@ $page = static fn (string $slug, int|null $num, array $children = [], array $dra
 ];
 
 // the dialog for each query of the Panel
-$dialog = static function (array $query = [], array $field = []) use ($base, $root, $page): array {
+$dialog = static function (array $query = [], array $field = []) use ($plugins, $root, $page): array {
     $app = new App([
-        'roots' => ['index' => $root, 'plugins' => $base . '/site/plugins', 'runtime' => $root . '/runtime'],
+        'roots' => ['index' => $root, 'plugins' => $plugins, 'runtime' => $root . '/runtime'],
         'blueprints' => [
             // only holds the entries, as the collections of the office
             'pages/folder' => ['title' => 'Folder', 'options' => ['access' => false]],
