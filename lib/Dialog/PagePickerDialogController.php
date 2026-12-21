@@ -6,6 +6,7 @@ use Kirby\Cms\ModelWithContent;
 use Kirby\Cms\Page;
 use Kirby\Cms\Pages;
 use Kirby\Cms\Site;
+use Kirby\Exception\InvalidArgumentException;
 use Kirby\Panel\Collector\PagesCollector;
 use Kirby\Panel\Controller\Dialog\PagePickerDialogController as NativePagePickerDialogController;
 
@@ -18,6 +19,11 @@ use Kirby\Panel\Controller\Dialog\PagePickerDialogController as NativePagePicker
  */
 class PagePickerDialogController extends NativePagePickerDialogController
 {
+    /**
+     * Drafts are no children, so they cannot be offered
+     */
+    public const array STATUSES = ['listed', 'unlisted'];
+
     public function __construct(
         ModelWithContent $model,
         public string $status = 'listed',
@@ -25,6 +31,12 @@ class PagePickerDialogController extends NativePagePickerDialogController
         public Page|null $except = null,
         mixed ...$args
     ) {
+        if (in_array($status, self::STATUSES, true) === false) {
+            throw new InvalidArgumentException(
+                message: 'The status of a page picker must be "' . implode('" or "', self::STATUSES) . '", not "' . $status . '"'
+            );
+        }
+
         parent::__construct($model, ...$args);
     }
 
