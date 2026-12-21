@@ -3,6 +3,12 @@
 > [!NOTE]
 > This file is maintained automatically by semantic-release.
 
+## [1.0.1](https://github.com/grommasdietz/kirby-pagepicker-status/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+### Bug Fixes
+
+* refuse kirby-blueprint-open before 1.0.1 ([13a6da8](https://github.com/grommasdietz/kirby-pagepicker-status/commit/13a6da8747612e8e524d35a937a2fa25713090bd))
+
 ## 1.0.0 (2026-12-21)
 
 ### Features
