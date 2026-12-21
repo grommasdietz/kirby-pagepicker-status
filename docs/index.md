@@ -2,7 +2,8 @@
 
 ## Users
 
-- [Usage](./usage/index.md): Installation, options and blueprints
+- [Usage](./usage/index.md): The `status` option, its levels, its search and the dialog for other fields
+- [Architecture](./usage/architecture.md): How the plugin builds on Kirby
 
 ## Contributors
 

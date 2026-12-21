@@ -1,73 +1,52 @@
 # Kirby Pagepicker Status
 
-Adds the `status` option to the `pagepicker` field. The picker then only offers pages of one status, such as active clients, also inside other pages.
+Adds the `status` option to the `pagepicker` field of the [Kirby CMS](https://getkirby.com) Panel. The picker then only offers pages of one status, on every level, and its search goes through all levels.
 
 ## Requirements
 
-- Kirby 6.0.1 or later, below 7. Checked against Kirby 6.0.2
-- PHP 8.3 or later
+- Kirby 6.0.1 or later in the Kirby 6 series
+- PHP 8.3+
 
 ## Installation
 
-The repository is private for now. Add it to the `composer.json` of the site and require the plugin:
-
 ```bash
-composer config repositories.kirby-picker vcs https://github.com/grommasdietz/kirby-pagepicker-status
-composer require grommasdietz/kirby-pagepicker-status:dev-main
+composer require grommasdietz/kirby-pagepicker-status
 ```
 
----
+> [!TIP]
+> For a manual install, download the **Source code (zip)** archive of a GitHub release and copy it to `site/plugins/kirby-pagepicker-status`.
 
-## Usage
+## Quickstart
+
+Set `status` on a page picker:
 
 ```yaml
-clients:
-  type: pagepicker
-  query: site.find("clients")
-  subpages: true
-  status: listed
+fields:
+  authors:
+    type: pagepicker
+    query: site.find("authors")
+    status: listed
 ```
 
-| `status`   | Offers                              |
-| ---------- | ----------------------------------- |
-| none       | All pages, as in Kirby. The default |
-| `listed`   | Only listed pages, on every level   |
-| `unlisted` | Only unlisted pages, on every level |
+Editors then browse the listed authors and the listed pages below them. An unlisted author is left out together with everything below it. See [usage](docs/usage/index.md) for the levels, the search and the dialog for fields of other plugins.
 
-With `status`, the dialog differs from Kirby's:
+### Documentation
 
-- The status applies to every level. A listed page below an unlisted one is not offered
-- The search looks through the current level and all levels below it. Kirby only searches the current level
-- A page only has an arrow to its subpages if one of them can be picked
-- The query can point to a page without access to its view, such as a page with `access: false` that only holds others
+- [Usage](docs/usage/index.md): The `status` option, its levels, its search and the dialog for other fields
+- [Architecture](docs/usage/architecture.md): How the plugin builds on Kirby
 
-Pages that are already selected stay in the field when their status changes.
+All guides, including [contributions](docs/contributions/index.md) and [maintenance](docs/maintenance/index.md), are listed in the [documentation](docs/index.md).
 
 ---
 
-## How it works
+## Project information
 
-- `Picker` extends the registered class of the `pagepicker` field once all plugins are loaded. The option therefore works together with [kirby-open](https://github.com/grommasdietz/kirby-open#readme)
-- `Field\PagePickerField` adds the option and uses the own dialog if it is set
-- `Dialog\PagePickerDialogController` extends Kirby's dialog. The Panel needs no code of its own
-
-[kirby-positions](https://github.com/grommasdietz/kirby-positions#readme) uses the dialog as well. Its `except` argument leaves out a page with all pages below it.
+- [Changelog](CHANGELOG.md)
+- [Security policy and reporting](SECURITY.md)
+- [Contributing](CONTRIBUTING.md)
 
 ---
-
-## Tests
-
-`composer test:checks` runs [tests/status.php](tests/status.php), which is part of `composer verify`. It creates a temporary site and checks the levels, the search and the field with and without the option.
-
----
-
-## Limitations
-
-> [!IMPORTANT]
-> The plugin extends internals of Kirby's page picker. Test it again after every Kirby update.
-
-- A `pagepicker` class that another plugin declares `final` cannot be extended. The option then has no effect
 
 ## License
 
-[GD Commercial Plugin License](LICENSE.md) © 2026 Grommas Dietz
+[MIT](LICENSE.md) © 2026 Grommas Dietz
