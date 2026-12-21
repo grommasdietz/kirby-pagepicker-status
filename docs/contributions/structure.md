@@ -6,7 +6,7 @@ Runtime entry points:
 
 Authoring sources:
 
-- `lib/` (PHP): add classes under the `GrommasDietz\\Picker\\` namespace.
+- `lib/` (PHP): add classes under the `GrommasDietz\\PagePickerStatus\\` namespace.
 
 Optional plugin folders. Add them only when they contain shipped files. Skip empty placeholders:
 

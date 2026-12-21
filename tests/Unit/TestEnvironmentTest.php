@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace GrommasDietz\Picker\Tests\Unit;
+namespace GrommasDietz\PagePickerStatus\Tests\Unit;
 
 use Kirby\Cms\App;
-use GrommasDietz\Picker\Tests\Support\TestEnvironment;
-use GrommasDietz\Picker\Tests\TestCase;
+use GrommasDietz\PagePickerStatus\Tests\Support\TestEnvironment;
+use GrommasDietz\PagePickerStatus\Tests\TestCase;
 use PHPUnit\Framework\Attributes\PreserveGlobalState;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 

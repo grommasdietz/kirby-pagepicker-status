@@ -39,7 +39,7 @@ if (!class_exists('Kirby\\Filesystem\\Dir')) {
 
 require __DIR__ . '/../tests/Support/TestEnvironment.php';
 
-use GrommasDietz\Picker\Tests\Support\TestEnvironment;
+use GrommasDietz\PagePickerStatus\Tests\Support\TestEnvironment;
 
 $options = getopt(
     '',
@@ -65,7 +65,7 @@ $value = static function (mixed $option, string $environment, string $fallback):
     return $fallback;
 };
 
-$email = $value($options['email'] ?? null, 'KIRBY_USER_EMAIL', 'admin@kirby-picker.test');
+$email = $value($options['email'] ?? null, 'KIRBY_USER_EMAIL', 'admin@kirby-pagepicker-status.test');
 $password = $value($options['password'] ?? null, 'KIRBY_USER_PASSWORD', 'playwright');
 $name = $value($options['name'] ?? null, 'KIRBY_USER_NAME', 'Test Admin');
 $role = $value($options['role'] ?? null, 'KIRBY_USER_ROLE', 'admin');

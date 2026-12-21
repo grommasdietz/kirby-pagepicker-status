@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Do not open a public issue for a security problem. Email `security@grommas-dietz.com` with the subject line `Kirby Picker: Security report` and include:
+Do not open a public issue for a security problem. Email `security@grommas-dietz.com` with the subject line `Kirby Pagepicker Status: Security report` and include:
 
 - affected plugin, Kirby and PHP versions
 - concise reproduction steps with fictional data

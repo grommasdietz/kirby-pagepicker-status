@@ -1,6 +1,6 @@
 {
-    "name": "grommasdietz/kirby-picker",
-    "description": "Page pickers that offer pages of one status, through all levels",
+    "name": "grommasdietz/kirby-pagepicker-status",
+    "description": "Adds a status option to the pagepicker field, which then offers pages of one status on every level",
     "version": "1.0.0",
     "type": "kirby-plugin",
     "license": "proprietary",
@@ -13,9 +13,9 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/grommasdietz/kirby-picker/issues",
-        "source": "https://github.com/grommasdietz/kirby-picker",
-        "docs": "https://github.com/grommasdietz/kirby-picker/blob/main/README.md"
+        "issues": "https://github.com/grommasdietz/kirby-pagepicker-status/issues",
+        "source": "https://github.com/grommasdietz/kirby-pagepicker-status",
+        "docs": "https://github.com/grommasdietz/kirby-pagepicker-status/blob/main/README.md"
     },
     "keywords": [
         "kirby",
@@ -25,7 +25,7 @@
     ],
     "autoload": {
         "psr-4": {
-            "GrommasDietz\\Picker\\": "lib/"
+            "GrommasDietz\\PagePickerStatus\\": "lib/"
         }
     },
     "require": {
@@ -62,7 +62,7 @@
         "test:unit": "./vendor/bin/phpunit --testsuite Unit",
         "test:integration": "./vendor/bin/phpunit --testsuite Integration",
         "test:smoke": "php tests/run.php",
-        "test:checks": "@php tests/picker.php",
+        "test:checks": "@php tests/status.php",
         "test:coverage": "./vendor/bin/phpunit --coverage-text",
         "psalm": "./vendor/bin/psalm --no-cache --show-info=true",
         "lint": "./vendor/bin/php-cs-fixer fix --dry-run --diff",

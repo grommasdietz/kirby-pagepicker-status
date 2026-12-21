@@ -29,7 +29,7 @@ labels: bug
 
 ## Setup details
 
-**Kirby Picker version**
+**Kirby Pagepicker Status version**
 
 <!-- Plugin version or commit hash. -->
 

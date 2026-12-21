@@ -4,9 +4,9 @@ Office plugin of Grommas Dietz, in a repository of its own since 2026-12-20. It 
 
 ## Plugin rules
 
-- Plugin entry: `index.php` registers `App::plugin('grommasdietz/picker', ...)`. PHP classes live in `lib/` under `GrommasDietz\Picker\`.
-- Keep the handle `grommasdietz/picker`, its options `grommasdietz.picker.*` and the names of blueprints, fields and stored values stable. Sites already configure and store them.
-- `tests/picker.php` holds the checks of the plugin from its time in the office site. It boots Kirby with the root Composer dependencies, the checkout, the plugins in `site/plugins` and the test plugins in `tests/Fixtures/plugins`. Move checks into PHPUnit tests when you change them.
+- Plugin entry: `index.php` registers `App::plugin('grommasdietz/pagepicker-status', ...)`. PHP classes live in `lib/` under `GrommasDietz\PagePickerStatus\`.
+- Keep the handle `grommasdietz/pagepicker-status`, its options `grommasdietz.pagepicker-status.*` and the names of blueprints, fields and stored values stable. Sites already configure and store them.
+- `tests/status.php` holds the checks of the plugin from its time in the office site. It boots Kirby with the root Composer dependencies, the checkout, the plugins in `site/plugins` and the test plugins in `tests/Fixtures/plugins`. Move checks into PHPUnit tests when you change them.
 - **One distribution policy.** Dependency-free plugins may use GitHub tag archives. Plugins with unbundled runtime dependencies are Composer-only. Do not upload redundant source or vendor-inclusive ZIP assets.
 - **Synchronized versions.** The Git tag, `composer.json` and the private tooling-only `package.json` contain the same version. Semantic Release updates them together. Releases stay off in `ci.yml` until the plugin is published.
 - Playground: `playground/` is a disposable Kirby site for the browser tests and for trying the plugin. Keep fixtures under `playground/site/**` minimal.

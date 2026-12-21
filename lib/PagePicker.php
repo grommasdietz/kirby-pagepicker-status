@@ -1,8 +1,8 @@
 <?php
 
-namespace GrommasDietz\Picker;
+namespace GrommasDietz\PagePickerStatus;
 
-use GrommasDietz\Picker\Field\PagePickerField;
+use GrommasDietz\PagePickerStatus\Field\PagePickerField;
 use Kirby\Form\Field;
 use ReflectionClass;
 
@@ -13,7 +13,7 @@ use ReflectionClass;
  * one as well. Once all plugins are loaded, the class of this plugin
  * extends the registered one and so keeps what those plugins added.
  */
-final class Picker
+final class PagePicker
 {
     private const string TYPE = 'pagepicker';
 

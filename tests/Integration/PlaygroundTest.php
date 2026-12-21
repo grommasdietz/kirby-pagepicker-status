@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace GrommasDietz\Picker\Tests\Integration;
+namespace GrommasDietz\PagePickerStatus\Tests\Integration;
 
-use GrommasDietz\Picker\Tests\TestCase;
+use GrommasDietz\PagePickerStatus\Tests\TestCase;
 
 final class PlaygroundTest extends TestCase
 {
@@ -17,7 +17,7 @@ final class PlaygroundTest extends TestCase
 
     public function testPluginRegistersWithKirby(): void
     {
-        $this->assertNotNull($this->kirby->plugin('grommasdietz/picker'));
+        $this->assertNotNull($this->kirby->plugin('grommasdietz/pagepicker-status'));
     }
 
     public function testHomePageCanBeLoaded(): void
@@ -32,7 +32,7 @@ final class PlaygroundTest extends TestCase
     {
         // Clean up any leftover test users from a prior run
         // (prepareAccounts is non-destructive to support seeded users)
-        foreach (['primary-admin@kirby-picker.test', 'secondary-admin@kirby-picker.test'] as $email) {
+        foreach (['primary-admin@kirby-pagepicker-status.test', 'secondary-admin@kirby-pagepicker-status.test'] as $email) {
             $existing = $this->kirby->user($email);
             $existing?->delete();
         }
@@ -42,14 +42,14 @@ final class PlaygroundTest extends TestCase
         $this->assertGreaterThanOrEqual(1, $seededCount);
 
         $primaryAdmin = $this->kirby->users()->create([
-            'email' => 'primary-admin@kirby-picker.test',
+            'email' => 'primary-admin@kirby-pagepicker-status.test',
             'name' => 'Primary Admin',
             'role' => 'admin',
             'password' => 'test-password',
         ]);
 
         $secondaryAdmin = $this->kirby->users()->create([
-            'email' => 'secondary-admin@kirby-picker.test',
+            'email' => 'secondary-admin@kirby-pagepicker-status.test',
             'name' => 'Secondary Admin',
             'role' => 'admin',
             'password' => 'test-password',
@@ -63,7 +63,7 @@ final class PlaygroundTest extends TestCase
 
         $this->assertCount($seededCount + 1, $this->kirby->users());
         $this->assertNotNull(
-            $this->kirby->user('primary-admin@kirby-picker.test')
+            $this->kirby->user('primary-admin@kirby-pagepicker-status.test')
         );
 
         // Clean up test-created user so it doesn't persist on disk

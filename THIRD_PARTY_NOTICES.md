@@ -1,6 +1,6 @@
 # Third-party notices
 
-Kirby Picker uses the following third-party dependencies:
+Kirby Pagepicker Status uses the following third-party dependencies:
 
 ---
 

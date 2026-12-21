@@ -1,6 +1,6 @@
 <?php
 
-namespace GrommasDietz\Picker\Dialog;
+namespace GrommasDietz\PagePickerStatus\Dialog;
 
 use Kirby\Cms\ModelWithContent;
 use Kirby\Cms\Page;

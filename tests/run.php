@@ -16,12 +16,12 @@ if (!is_file($autoload)) {
 require $autoload;
 require __DIR__ . '/Support/TestEnvironment.php';
 
-use GrommasDietz\Picker\Tests\Support\TestEnvironment;
+use GrommasDietz\PagePickerStatus\Tests\Support\TestEnvironment;
 
 try {
     $kirby = TestEnvironment::boot();
 
-    if ($kirby->plugin('grommasdietz/picker') === null) {
+    if ($kirby->plugin('grommasdietz/pagepicker-status') === null) {
         throw new RuntimeException('Plugin registration failed.');
     }
 

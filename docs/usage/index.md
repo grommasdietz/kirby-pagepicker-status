@@ -1,6 +1,6 @@
 # Usage
 
-The [README](../../README.md) describes how to install and use Kirby Picker: its requirements, options and blueprints.
+The [README](../../README.md) describes how to install and use Kirby Pagepicker Status: its requirements, options and blueprints.
 
 ---
 

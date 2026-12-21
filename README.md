@@ -1,4 +1,4 @@
-# Kirby Picker
+# Kirby Pagepicker Status
 
 Adds the `status` option to the `pagepicker` field. The picker then only offers pages of one status, such as active clients, also inside other pages.
 
@@ -12,8 +12,8 @@ Adds the `status` option to the `pagepicker` field. The picker then only offers 
 The repository is private for now. Add it to the `composer.json` of the site and require the plugin:
 
 ```bash
-composer config repositories.kirby-picker vcs https://github.com/grommasdietz/kirby-picker
-composer require grommasdietz/kirby-picker:dev-main
+composer config repositories.kirby-picker vcs https://github.com/grommasdietz/kirby-pagepicker-status
+composer require grommasdietz/kirby-pagepicker-status:dev-main
 ```
 
 ---
@@ -57,7 +57,7 @@ Pages that are already selected stay in the field when their status changes.
 
 ## Tests
 
-`composer test:checks` runs [tests/picker.php](tests/picker.php), which is part of `composer verify`. It creates a temporary site and checks the levels, the search and the field with and without the option.
+`composer test:checks` runs [tests/status.php](tests/status.php), which is part of `composer verify`. It creates a temporary site and checks the levels, the search and the field with and without the option.
 
 ---
 

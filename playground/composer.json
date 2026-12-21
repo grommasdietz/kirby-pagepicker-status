@@ -19,7 +19,7 @@
   },
   "autoload": {
     "psr-4": {
-      "GrommasDietz\\Picker\\": "../lib/"
+      "GrommasDietz\\PagePickerStatus\\": "../lib/"
     }
   }
 }

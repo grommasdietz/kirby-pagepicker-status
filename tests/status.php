@@ -1,7 +1,7 @@
 <?php
 
-use GrommasDietz\Picker\Dialog\PagePickerDialogController;
-use GrommasDietz\Picker\Field\PagePickerField;
+use GrommasDietz\PagePickerStatus\Dialog\PagePickerDialogController;
+use GrommasDietz\PagePickerStatus\Field\PagePickerField;
 use Kirby\Cms\App;
 use Kirby\Filesystem\Dir;
 use Kirby\Form\Field;
@@ -11,7 +11,7 @@ use Kirby\Form\Form;
 // so plugins that replace the same field take part.
 require dirname(__DIR__) . '/vendor/autoload.php';
 $plugins = require __DIR__ . '/Support/plugins.php';
-$root = sys_get_temp_dir() . '/picker-' . bin2hex(random_bytes(6));
+$root = sys_get_temp_dir() . '/pagepicker-status-' . bin2hex(random_bytes(6));
 
 $check = static function (bool $condition, string $message): void {
     if ($condition === false) {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace GrommasDietz\Picker\Tests\Unit;
+namespace GrommasDietz\PagePickerStatus\Tests\Unit;
 
 use PHPUnit\Framework\TestCase;
 use RuntimeException;

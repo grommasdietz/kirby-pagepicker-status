@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace GrommasDietz\Picker\Tests;
+namespace GrommasDietz\PagePickerStatus\Tests;
 
 use Kirby\Cms\App;
-use GrommasDietz\Picker\Tests\Support\TestEnvironment;
+use GrommasDietz\PagePickerStatus\Tests\Support\TestEnvironment;
 use PHPUnit\Framework\TestCase as BaseTestCase;
 
 /**

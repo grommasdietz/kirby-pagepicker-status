@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace GrommasDietz\Picker\Tests\Integration;
+namespace GrommasDietz\PagePickerStatus\Tests\Integration;
 
 use PHPUnit\Framework\TestCase;
 

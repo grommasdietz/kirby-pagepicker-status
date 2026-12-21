@@ -1,13 +1,13 @@
 <?php
 
-namespace GrommasDietz\Picker\Field;
+namespace GrommasDietz\PagePickerStatus\Field;
 
-use GrommasDietz\Picker\Dialog\PagePickerDialogController;
+use GrommasDietz\PagePickerStatus\Dialog\PagePickerDialogController;
 use Kirby\Reflection\Attributes\Prop;
 
 /**
  * The registered `pagepicker` field with the `status` option.
- * Its parent is an alias, see `GrommasDietz\Picker\Picker`.
+ * Its parent is an alias, see `GrommasDietz\PagePickerStatus\PagePicker`.
  */
 class PagePickerField extends PagePickerFieldParent
 {
