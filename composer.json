@@ -3,7 +3,7 @@
     "description": "Adds a status option to the pagepicker field, which then offers pages of one status on every level",
     "version": "1.0.0",
     "type": "kirby-plugin",
-    "license": "proprietary",
+    "license": "MIT",
     "authors": [
         {
             "name": "Grommas Dietz",
