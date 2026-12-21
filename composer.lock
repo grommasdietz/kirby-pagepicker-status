@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bb56352b730b83b0e745702a1b954809",
+    "content-hash": "79ccf610ab61313d4ce8b7b5958f9c6c",
     "packages": [
         {
             "name": "getkirby/composer-installer",
@@ -2141,17 +2141,17 @@
             "published-time": "2026-12-17T11:53:49+00:00"
         },
         {
-            "name": "grommasdietz/kirby-blueprint-open",
-            "version": "1.0.1",
+            "name": "grommasdietz/kirby-option-open",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/grommasdietz/kirby-blueprint-open.git",
-                "reference": "bd877db968ecac6aa9b1e5fe3e4e960551ca49d3"
+                "url": "https://github.com/grommasdietz/kirby-option-open.git",
+                "reference": "204c46b7dadb28eda6c1af7f50017bc42f40c8e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/grommasdietz/kirby-blueprint-open/zipball/bd877db968ecac6aa9b1e5fe3e4e960551ca49d3",
-                "reference": "bd877db968ecac6aa9b1e5fe3e4e960551ca49d3",
+                "url": "https://api.github.com/repos/grommasdietz/kirby-option-open/zipball/204c46b7dadb28eda6c1af7f50017bc42f40c8e4",
+                "reference": "204c46b7dadb28eda6c1af7f50017bc42f40c8e4",
                 "shasum": ""
             },
             "require": {
@@ -2159,7 +2159,8 @@
                 "php": "^8.3"
             },
             "conflict": {
-                "getkirby/cms": "<6.0.1 || >=7.0"
+                "getkirby/cms": "<6.0.1 || >=7.0",
+                "grommasdietz/kirby-blueprint-open": "*"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.93",
@@ -2204,12 +2205,12 @@
                 "kirby6"
             ],
             "support": {
-                "docs": "https://github.com/grommasdietz/kirby-blueprint-open/blob/main/README.md",
-                "issues": "https://github.com/grommasdietz/kirby-blueprint-open/issues",
-                "source": "https://github.com/grommasdietz/kirby-blueprint-open"
+                "docs": "https://github.com/grommasdietz/kirby-option-open/blob/main/README.md",
+                "issues": "https://github.com/grommasdietz/kirby-option-open/issues",
+                "source": "https://github.com/grommasdietz/kirby-option-open"
             },
-            "time": "2026-12-21T09:50:39+00:00",
-            "published-time": "2026-12-21T09:50:44+00:00"
+            "time": "2026-12-21T13:01:58+00:00",
+            "published-time": "2026-12-21T13:17:01+00:00"
         },
         {
             "name": "kelunik/certificate",

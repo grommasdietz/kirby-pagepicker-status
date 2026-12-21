@@ -37,7 +37,7 @@
     "vimeo/psalm": "^7.13.2",
     "friendsofphp/php-cs-fixer": "^3.93",
     "getkirby/cms": "^6.0.1",
-    "grommasdietz/kirby-blueprint-open": "^1.0.1"
+    "grommasdietz/kirby-option-open": "^2.0"
   },
   "config": {
     "optimize-autoloader": true,

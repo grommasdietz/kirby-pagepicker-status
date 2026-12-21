@@ -54,7 +54,7 @@ The search goes through the current level and all levels below it, with the same
 
 ## With other plugins
 
-The plugin extends the class that is registered for `pagepicker` once all plugins are loaded. Options that other plugins add to the field therefore keep working, such as `open` of [Kirby Blueprint Open](https://github.com/grommasdietz/kirby-blueprint-open#readme) 1.0.1 or later. A class that another plugin declares `final` cannot be extended, and `status` then has no effect. Composer therefore refuses Kirby Blueprint Open 1.0.0, whose class is final.
+The plugin extends the class that is registered for `pagepicker` once all plugins are loaded. Options that other plugins add to the field therefore keep working, such as `open` of [Kirby Open Option](https://github.com/grommasdietz/kirby-option-open#readme). A class that another plugin declares `final` cannot be extended, and `status` then has no effect. Composer therefore refuses Kirby Blueprint Open 1.0.0, the former name of Kirby Open Option, whose class is final.
 
 ---
 
