@@ -36,7 +36,8 @@
     "phpunit/phpunit": "^12.5",
     "vimeo/psalm": "^7.13.2",
     "friendsofphp/php-cs-fixer": "^3.93",
-    "getkirby/cms": "^6.0.1"
+    "getkirby/cms": "^6.0.1",
+    "grommasdietz/kirby-blueprint-open": "^1.0.1"
   },
   "config": {
     "optimize-autoloader": true,
@@ -97,6 +98,7 @@
     }
   },
   "conflict": {
-    "getkirby/cms": "<6.0.1 || >=7.0"
+    "getkirby/cms": "<6.0.1 || >=7.0",
+    "grommasdietz/kirby-blueprint-open": "<1.0.1"
   }
 }

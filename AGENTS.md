@@ -8,6 +8,7 @@ Repository guide for the Kirby Pagepicker Status plugin (`grommasdietz/pagepicke
 - Plugin entry: `index.php` registers `App::plugin('grommasdietz/pagepicker-status', ...)`. PHP code lives under `lib` (namespace `GrommasDietz\\PagePickerStatus\\`). The plugin has no Panel code.
 - Keep the handle `grommasdietz/pagepicker-status`, the option `status` and the arguments of `Dialog\PagePickerDialogController` stable. Blueprints and the fields of other plugins use them.
 - `tests/status.php` checks the plugin on a temporary site as `composer test:checks`. It boots Kirby with the root dependencies, the checkout, the plugins in `site/plugins` and the test plugins in `tests/Fixtures/plugins`. Move checks into PHPUnit tests when you change them.
+- `kirby-blueprint-open` is a development dependency for the tests, installed from Packagist. Composer refuses its versions before 1.0.1, whose page picker class is final.
 - `playground` is the self-contained Kirby site for integration and browser tests.
 - Focused commands: `pnpm lint`, `pnpm run test:browser`, `composer test`, `composer test:checks` and `composer psalm`.
 - Release process: [docs/maintenance/workflow.md](docs/maintenance/workflow.md). Contributor workflow: [CONTRIBUTING.md](CONTRIBUTING.md). Security policy: [SECURITY.md](SECURITY.md).
