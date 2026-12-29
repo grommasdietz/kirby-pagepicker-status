@@ -1,12 +1,12 @@
 <?php
 
-declare(strict_types=1);
+declare(strict_types = 1);
 
 namespace GrommasDietz\PagePickerStatus\Tests\Unit;
 
-use Kirby\Cms\App;
 use GrommasDietz\PagePickerStatus\Tests\Support\TestEnvironment;
 use GrommasDietz\PagePickerStatus\Tests\TestCase;
+use Kirby\Cms\App;
 use PHPUnit\Framework\Attributes\PreserveGlobalState;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
